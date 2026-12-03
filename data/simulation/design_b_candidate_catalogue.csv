@@ -1,0 +1,31 @@
+pair_id,label,ligand,receptor,ligand_symbol,receptor_symbol,signal_group,spatial_regime,identity_origin,reference,matched_true_id,relation_id,in_provided_prior,in_provided_literature_subset
+T01,TRUE,AT4G12970,AT2G26330,EPFL9,ER,G01,compact,original reference,10.1038/nature14561,T01,0,True,True
+T02,TRUE,AT3G24770,AT5G61480,CLE41,PXY,G02,compact,original reference,original generator reference identity,T02,22,True,True
+T03,TRUE,AT1G26600,AT5G65700,CLE9,BAM1,G03,shifted,original reference,10.1038/s41477-018-0317-4,T03,3,False,False
+T04,TRUE,AT4G34600,AT4G20140,CIF2,SGN3,G04,broad,original reference,original generator reference identity,T04,20,True,True
+T05,TRUE,AT3G49780,AT2G02220,PSK4,PSKR1,G05,broad,original reference,original generator reference identity,T05,18,False,False
+T06,TRUE,AT1G02900,AT3G51550,RALF1,FER,G06,shifted,additional literature reference,10.1126/science.1244454,T06,9,True,True
+T07,TRUE,AT3G16570,AT3G51550,RALF23,FER,G06,shifted,additional literature reference,10.1126/science.aal2541,T07,13,True,True
+T08,TRUE,AT1G68765,AT4G28490,IDA,HAE,G07,broad,additional literature reference,10.7554/eLife.15075,T08,4,True,True
+T09,TRUE,AT1G68765,AT5G65710,IDA,HSL2,G07,broad,additional literature reference,IDA-HSL2 literature reference,T09,28,True,True
+T10,TRUE,AT5G64900,AT1G73080,PROPEP1,PEPR1,G08,compact,additional literature reference,10.1073/pnas.0603729103,T10,10,True,True
+C01,CONFOUNDER,AT3G03190,AT5G66790,AT3G03190,AT5G66790,none,tissue background,provided PlantPhoneDB snapshot,orthologs,T01,5,True,False
+C02,CONFOUNDER,AT2G43790,AT5G39020,AT2G43790,AT5G39020,none,tissue background,provided PlantPhoneDB snapshot,orthologs,T02,15,True,False
+C03,CONFOUNDER,AT4G14010,AT3G25717,AT4G14010,AT3G25717,none,tissue background,provided PlantPhoneDB snapshot,STRING,T03,25,True,False
+C04,CONFOUNDER,AT4G02520,AT1G16160,AT4G02520,AT1G16160,none,tissue background,provided PlantPhoneDB snapshot,orthologs,T04,12,True,False
+C05,CONFOUNDER,AT2G23200,AT5G38990,AT2G23200,AT5G38990,none,tissue background,provided PlantPhoneDB snapshot,orthologs,T05,11,True,False
+C06,CONFOUNDER,AT1G24140,AT1G60630,AT1G24140,AT1G60630,none,tissue background,provided PlantPhoneDB snapshot,orthologs,T06,6,True,False
+C07,CONFOUNDER,AT2G26870,AT1G17230,AT2G26870,AT1G17230,none,tissue background,provided PlantPhoneDB snapshot,STRING,T07,14,True,False
+C08,CONFOUNDER,AT4G18670,AT2G14890,AT4G18670,AT2G14890,none,tissue background,provided PlantPhoneDB snapshot,STRING,T08,16,True,False
+C09,CONFOUNDER,AT5G52640,AT3G46290,AT5G52640,AT3G46290,none,tissue background,provided PlantPhoneDB snapshot,orthologs,T09,17,True,False
+C10,CONFOUNDER,AT5G54380,AT5G61350,AT5G54380,AT5G61350,none,tissue background,provided PlantPhoneDB snapshot,orthologs,T10,8,True,False
+R01,RANDOM,AT3G62250,AT3G04690,AT3G62250,AT3G04690,none,unstructured,provided PlantPhoneDB snapshot,orthologs,T01,23,True,False
+R02,RANDOM,AT1G70490,AT1G16120,AT1G70490,AT1G16120,none,unstructured,provided PlantPhoneDB snapshot,orthologs,T02,26,True,False
+R03,RANDOM,AT3G23010,AT1G16110,AT3G23010,AT1G16110,none,unstructured,provided PlantPhoneDB snapshot,orthologs,T03,21,True,False
+R04,RANDOM,AT1G14700,AT1G79670,AT1G14700,AT1G79670,none,unstructured,provided PlantPhoneDB snapshot,IntAct,T04,19,True,False
+R05,RANDOM,AT1G28490,AT1G04760,AT1G28490,AT1G04760,none,unstructured,provided PlantPhoneDB snapshot,STRING,T05,24,True,False
+R06,RANDOM,AT1G73965,AT2G23950,AT1G73965,AT2G23950,none,unstructured,provided PlantPhoneDB snapshot,literature,T06,7,True,True
+R07,RANDOM,AT1G26420,AT1G51890,AT1G26420,AT1G51890,none,unstructured,provided PlantPhoneDB snapshot,STRING,T07,2,True,False
+R08,RANDOM,AT2G26300,AT2G23450,AT2G26300,AT2G23450,none,unstructured,provided PlantPhoneDB snapshot,orthologs,T08,29,True,False
+R09,RANDOM,AT2G34925,AT1G08590,AT2G34925,AT1G08590,none,unstructured,provided PlantPhoneDB snapshot,STRING,T09,1,True,False
+R10,RANDOM,AT2G18170,AT2G39360,AT2G18170,AT2G39360,none,unstructured,provided PlantPhoneDB snapshot,orthologs,T10,27,True,False

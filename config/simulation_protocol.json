@@ -1,0 +1,41 @@
+{
+  "seed": 20261202,
+  "random_generator": "NumPy PCG64 (default_rng)",
+  "seeds": "SeedSequence([20261202, design_id, replicate]); original=1, alternative=2",
+  "masking": "U~Uniform(0,1) drawn once per stored positive entry in sorted CSR row/column order. An entry is removed when its draw is below the stated rate, nesting masks across rates and sharing each masked count matrix across methods.",
+  "n_spots": 496,
+  "n_unchanged_genes_checked": 18188,
+  "spot_qc": "At least 200 detected background genes in pre-simulation reference counts, excluding all 58 genes modified in the alternative construction. Same fixed locations in both designs. No spot removed or added after masking.",
+  "normalization": "Full-library normalization to 10000 followed by log1p, after masking.",
+  "methods": "Archived identical baseline and bivariate Moran functions plus SpatialDM 0.3.1 global z-score.",
+  "spatialdm_degenerate": "Any pair where either gene is constant receives neutral z=0.",
+  "spatialdm_length_scale": 95.0648002451338,
+  "scorer_sha256": "a8639de6ea4c152611e68e08b31ea0d42cad09034077a6aa85e25469bc55e336",
+  "condition_rates": [
+    0,
+    20,
+    40,
+    60,
+    80
+  ],
+  "realizations": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "versions": {
+    "spatialdm": "0.3.1",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.8.0",
+    "anndata": "0.12.11"
+  }
+}

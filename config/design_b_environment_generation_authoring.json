@@ -1,0 +1,15 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "anndata": "0.13.4",
+    "h5py": "3.16.0",
+    "matplotlib": "3.11.2",
+    "Pillow": "13.0.0",
+    "python-docx": "1.2.0",
+    "lxml": "6.1.1"
+  }
+}

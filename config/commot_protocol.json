@@ -1,0 +1,25 @@
+{
+  "release": "https://pypi.org/project/commot/0.0.3/",
+  "source_archive_sha256": "f31e73cbc65058598fbde5f22c9ebc7d0b9466793a5729342d3192dbda599bd9",
+  "scoring_module_sha256": "82006d4bd9eb7665dd9c35788c574fd6db53f9c27fc4478ea92f5165f375ecb9",
+  "scoring_entry_point": "commot.tools._spatial_communication.spatial_communication",
+  "software_version": {
+    "anndata": "0.12.11",
+    "numpy": "2.4.4",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0"
+  },
+  "pot": "0.9.6.post1",
+  "input": "The benchmark's frozen 496-spot log1p normalized unmasked expression and fixed candidate lists.",
+  "distance_threshold": "3.5 times the median nearest-neighbor distance",
+  "distance_threshold_value": 166.36340042898414,
+  "other_options": {
+    "heteromeric": false,
+    "smooth": false,
+    "unlisted": "release defaults"
+  },
+  "candidate_score": "Sum of official transport scores between distinct locations for each candidate.",
+  "label_use": "Class labels joined after scoring solely to evaluate AUROC and AP.",
+  "pythonhashseed": "0"
+}

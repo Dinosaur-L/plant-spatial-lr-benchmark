@@ -1,0 +1,17 @@
+{
+  "seed": 2026120209,
+  "coupling_levels": [
+    0.0,
+    0.5,
+    0.9
+  ],
+  "replicates": 10,
+  "input": "补充分析_替代模拟30对_20261114",
+  "scorer_sha256": "a8639de6ea4c152611e68e08b31ea0d42cad09034077a6aa85e25469bc55e336",
+  "field": "Independent Gaussian noise filtered by the same row-normalized Gaussian spatial kernel.",
+  "kernel_bandwidth": "1.5 times median nearest-neighbor separation",
+  "receiver_field": "rho times the sum of linked ligand fields divided by sqrt(number of ligands), plus sqrt(1-rho**2) times an independent receiver field",
+  "preserved": "Spot identities and domains, candidate identities and labels, every non-target gene entry, and raw count multisets within each domain for target genes.",
+  "targets": "Remap TRUE genes by the corresponding field rank within domains. Use the same ligand maps across all rho conditions.",
+  "interpretation": "rho is the latent mixing coefficient, not the correlation of observed counts. The designed intervention varies spatial coupling while keeping domain marginals and the field-generating kernel fixed."
+}

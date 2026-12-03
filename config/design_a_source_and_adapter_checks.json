@@ -1,0 +1,22 @@
+{
+  "all_checks_passed": true,
+  "checks": {
+    "backbone_counts_match_source_real_counts_layer": true,
+    "backbone_spot_ids_match_source": true,
+    "backbone_gene_ids_match_source": true,
+    "backbone_coordinates_match_source": true,
+    "backbone_tissue_labels_match_source": true,
+    "archived_generator_hash_matches_input": true,
+    "original_formulas_match_adapter_first_stream": true
+  },
+  "reference_stream": {
+    "entropy": 20261112,
+    "spawn_key": [
+      0
+    ],
+    "bit_generator": "PCG64"
+  },
+  "different_count_entries_original_vs_adapter": 0,
+  "original_input_sha256": "c47f5886aed96fa2756dac3ed2fd7dd8b5b4713da3d5f50a2078371a1898b75d",
+  "scope": "Generation formulas and fixed backbone; no inference-method performance is computed."
+}

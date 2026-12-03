@@ -1,0 +1,14 @@
+{
+  "python": "3.11.0 | packaged by conda-forge | (main, Oct 25 2022, 06:12:32) [MSC v.1929 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "anndata": "0.12.11",
+    "scanpy": "1.11.5",
+    "torch": "2.5.1+cu124",
+    "torch-geometric": "2.8.1",
+    "spatialdm": "0.3.1"
+  }
+}

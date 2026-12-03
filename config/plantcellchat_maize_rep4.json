@@ -1,0 +1,20 @@
+{
+  "method": "PlantCellChat spatial (fixed candidates)",
+  "source_commit": "d730afde0ea1ea52f6f48c51dfcd16ddd306ecc8",
+  "parameters": {
+    "Kh": 0.5,
+    "n": 1,
+    "k.neighbors": 5,
+    "n.distance": 10
+  },
+  "statistic": "Mean of the pinned PlantCellChat spatial probabilities over all ordered distinct spots.",
+  "input_sha256": "8dbab118f38ee7ae1a1d4eef8796b3635a1d616af85d11c04e95ff493a86cf05",
+  "permutations_per_reference": 9999,
+  "map_sha256": {
+    "domain": "57627b8c85dfeec0333deaa2b277e5cec90bdd4e609d36e322e465c4e9f00dc9",
+    "domain_block": "a24b9633734f719077dc23836c51cd9de61f5f67f2033796462965175929e9c4"
+  },
+  "native_R_max_absolute_difference": 9.660241356845845e-17,
+  "direct_difference": 2.168404344971009e-19,
+  "elapsed_sec": 24.74364520004019
+}

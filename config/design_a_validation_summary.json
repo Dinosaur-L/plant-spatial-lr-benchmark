@@ -1,0 +1,15 @@
+{
+  "all_checks_passed": true,
+  "replicates_validated": 10,
+  "checks_per_replicate": 18,
+  "unique_full_count_matrices": 10,
+  "pairwise_comparisons": 45,
+  "all_30_genes_differ_in_every_pair": true,
+  "min_pairwise_fraction_different": 0.5779949874686717,
+  "max_pairwise_fraction_different": 0.5916290726817043,
+  "replicates_reproduced_from_recorded_stream": 10,
+  "biological_sections": 1,
+  "spatial_geometries": 1,
+  "expression_realisations": 10,
+  "conditional_replication_statement": "Independent pseudorandom expression realisations conditional on one fixed tissue scaffold, candidate set and generation law."
+}

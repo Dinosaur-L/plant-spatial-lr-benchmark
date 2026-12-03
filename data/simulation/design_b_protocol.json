@@ -1,0 +1,109 @@
+{
+  "benchmark": "Alternative spatial events with empirical count resampling",
+  "source_dataset": "Arabidopsis leaf Stereo-seq scaffold; supplied real_counts layer; STDS0000104",
+  "source_spots": 665,
+  "analysis_spots": 496,
+  "genes": 18266,
+  "regenerated_genes": 58,
+  "unchanged_genes": 18208,
+  "candidates_per_class": 10,
+  "replicates": 10,
+  "master_seed": 20261114,
+  "design_seed": 2026111401,
+  "count_law": "Bootstrap empirical integer count multisets; rank-assign to latent fields",
+  "marginal_matching": "Each C/R candidate uses the exact count multisets of its preassigned T partner",
+  "generator_graph_use": false,
+  "generator_ligand_to_receptor_copy": false,
+  "event_count": 4,
+  "median_nearest_spacing": 47.5324001225661,
+  "regimes": {
+    "compact": {
+      "ligand_width_spacing": 1.25,
+      "receptor_width_spacing": 1.25,
+      "offset_spacing": 0.4
+    },
+    "shifted": {
+      "ligand_width_spacing": 1.25,
+      "receptor_width_spacing": 1.6,
+      "offset_spacing": 2.0
+    },
+    "broad": {
+      "ligand_width_spacing": 1.25,
+      "receptor_width_spacing": 3.5,
+      "offset_spacing": 0.8
+    }
+  },
+  "ellipticity": 1.4,
+  "true_event_coefficient": 1.5,
+  "true_tissue_coefficient": 0.4,
+  "true_residual_sd": 0.8,
+  "confounder_tissue_coefficient": 1.8,
+  "confounder_field_coefficient": 0.4,
+  "confounder_residual_sd": 0.8,
+  "plans_parameters": {
+    "min_genes": 200,
+    "min_detected": 10,
+    "quantile": 0.6,
+    "near": 6,
+    "background_ranks": [
+      7,
+      18
+    ],
+    "distance": "inverse 1+d/median",
+    "enrichment_minimum": 0.1,
+    "min_eligible": 5,
+    "min_supported": 5
+  },
+  "gat_parameters": {
+    "hidden": 256,
+    "heads": 4,
+    "num_layers": 3,
+    "dropout": 0.1,
+    "rel_emb_dim": 16,
+    "num_epoch": 1000,
+    "lr_rate": 0.0002,
+    "dgi_tau": 0.4,
+    "patience_limit": 200,
+    "min_stop": 500,
+    "seed": 42,
+    "graph_radius_spacing": 3.5,
+    "edge_gate": "nonzero within-gene quantile >=0.6",
+    "node_features": "50 PCs of 1000 most variable normalized genes",
+    "pair_aggregation": "mean of top 20 percent of globally min-max rescaled raw last-layer edge attention scores"
+  },
+  "tasks": [
+    "TRUE versus CONFOUNDER",
+    "TRUE versus non-TRUE"
+  ],
+  "metrics": [
+    "AUROC",
+    "average precision (AUPRC)",
+    "Recall@10",
+    "Precision@5"
+  ],
+  "no_performance_selection": "All 10 predeclared streams are retained, irrespective of relative method performance",
+  "source_sha256": {
+    "h5ad": "c47f5886aed96fa2756dac3ed2fd7dd8b5b4713da3d5f50a2078371a1898b75d",
+    "prior": "10ddf61413f4454ee1b4c05d4fa00903a801a1658f60ce6aa0c57d3288df73f4",
+    "prior_literature": "b6ca1314e71a1bdac2e9474d63b44051c53fdaf57c9778d4c4d42f720c33bf77",
+    "original_generator": "7696690544776c4adcbe4507543d00a4507179cad51d9635e783b02aa740dacc"
+  },
+  "generator_sha256": "9a3c0a37c7918cea2b09a0b16248a27505e8d09e9248309ba20ecc2ada446b5e",
+  "limitations": [
+    "simulated signal labels, not observed communication",
+    "one fixed biological section and geometry",
+    "small fixed candidate set",
+    "mechanism and candidate count change together",
+    "shared genes within TRUE modules induce candidate dependence"
+  ],
+  "archived_protocol_sha256": "492af1f0b4ebffbc3598c04ccc74c5eb150ba7a7cbb97f5c81baddb7b1716eec",
+  "evaluation_methods": [
+    "Expression product",
+    "Proximity-weighted expression",
+    "Bivariate Moran's I",
+    "SpatialDM",
+    "PlantCellChat",
+    "PlantCCC",
+    "COMMOT"
+  ]
+}
